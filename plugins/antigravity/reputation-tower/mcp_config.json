@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "reputation-tower": {
+      "serverUrl": "https://mission-control.reputationtower.ai/v1/mcp"
+    }
+  }
+}

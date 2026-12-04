@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reputation-tower": {
+      "type": "http",
+      "url": "https://mission-control.reputationtower.ai/v1/mcp"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "reputation-tower",
+  "displayName": "Reputation Tower",
+  "version": "0.1.0",
+  "description": "Sanctions and PEP checks, reputation risk audits and mention reviews of people and companies, each finding with its source and date.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Check Rosneft against sanctions and PEP lists",
+    "Run a reputation risk audit on Wirecard AG",
+    "What was published about Revolut in the last 7 days?"
+  ],
+  "category": "Research",
+  "keywords": [
+    "sanctions",
+    "pep",
+    "due-diligence",
+    "reputation",
+    "osint",
+    "mcp"
+  ],
+  "author": {
+    "name": "Reputation Tower",
+    "email": "hello@reputationtower.ai",
+    "url": "https://reputationtower.ai"
+  },
+  "homepage": "https://reputationtower.ai",
+  "repository": "https://github.com/reputation-tower/mcp",
+  "license": "MIT"
+}

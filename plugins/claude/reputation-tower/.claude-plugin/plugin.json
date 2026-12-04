@@ -1,0 +1,22 @@
+{
+  "name": "reputation-tower",
+  "version": "0.1.0",
+  "description": "Sanctions and PEP checks, reputation risk audits and mention reviews of people and companies, each finding with its source and date. Runs on your Reputation Tower account.",
+  "author": {
+    "name": "Reputation Tower",
+    "email": "hello@reputationtower.ai",
+    "url": "https://reputationtower.ai"
+  },
+  "homepage": "https://reputationtower.ai",
+  "repository": "https://github.com/reputation-tower/mcp",
+  "keywords": [
+    "sanctions",
+    "pep",
+    "due-diligence",
+    "reputation",
+    "osint",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://reputationtower.ai/privacy-policy/",
+  "license": "MIT"
+}

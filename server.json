@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.reputation-tower/mcp",
+  "title": "Reputation Tower",
+  "description": "Sanctions and PEP checks, reputation risk audits and mention reviews, each finding with its source.",
+  "repository": {
+    "url": "https://github.com/reputation-tower/mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://reputationtower.ai",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/reputation-tower/mcp/main/plugins/claude/reputation-tower/.claude-plugin/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["1024x1024"]
+    }
+  ],
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mission-control.reputationtower.ai/v1/mcp"
+    }
+  ]
+}
