@@ -4,6 +4,12 @@ Run Reputation Tower checks on people and companies from inside Claude and other
 agents. You ask in plain words; the agent finds the right check, runs it on your
 Reputation Tower account and returns the result with its sources and dates.
 
+**Who writes the answer.** The result of a check is written by Reputation Tower's own AI
+agents, not by the assistant you ask. Your assistant passes your request to Reputation
+Tower and shows you what comes back. The agents run on Reputation Tower's
+infrastructure, operated by Tuluko Group OÜ, and use large language models from
+OpenAI, Google, Anthropic and xAI, chosen per check.
+
 | Check | What you get |
 |---|---|
 | **Sanctions and PEP check** | One to five names against US, EU, UK, UN, Ukrainian and other sanctions lists and PEP data. One line per list: what was found, where nothing was found, what was not checked, with the date of the data. |

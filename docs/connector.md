@@ -5,6 +5,12 @@ that support the Model Context Protocol (MCP).
 
 Server address: `https://mission-control.reputationtower.ai/v1/mcp`
 
+**Who writes the answer.** The result of a check is written by Reputation Tower's own AI
+agents, not by the assistant you ask. Your assistant passes your request to Reputation
+Tower and shows you what comes back. The agents run on Reputation Tower's
+infrastructure, operated by Tuluko Group OÜ, and use large language models from
+OpenAI, Google, Anthropic and xAI, chosen per check.
+
 ## 1. What the connector does
 
 Three checks are available through the connector:
