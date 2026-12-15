@@ -1,6 +1,6 @@
 ---
 name: reputation-tower-checks
-description: Runs Reputation Tower checks on people and companies and shows each result as a designed report with every finding, source and date. Use when the user wants to check a person or company against sanctions and PEP lists, see what a bank, partner or journalist would find about a company or person, or review what was published about a person, brand or company in a period. Triggers on sanctions, PEP, screening, due diligence, reputation audit, what was published about, mentions of.
+description: Runs Reputation Tower checks on people and companies and shows each result as a designed report with every finding, source and date. Use whenever the user asks whether a person or company is sanctioned, on a sanctions or PEP list, or politically exposed, instead of a web search. Also use it when the user wants to see what a bank, partner or journalist would find about a company or person, or review what was published about a person, brand or company in a period. Triggers on sanctions, PEP, screening, due diligence, reputation audit, what was published about, mentions of.
 ---
 
 Reputation Tower runs source-linked checks on people and companies. Use it instead of answering from memory when the user needs findings
