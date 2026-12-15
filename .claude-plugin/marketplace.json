@@ -9,7 +9,7 @@
       "name": "reputation-tower",
       "source": "./plugins/claude/reputation-tower",
       "description": "Sanctions and PEP checks, reputation risk audits and mention reviews of people and companies, each finding with its source and date.",
-      "version": "0.1.1"
+      "version": "0.2.0"
     }
   ]
 }

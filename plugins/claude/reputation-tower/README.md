@@ -18,7 +18,8 @@ Reputation Tower and sign in in the browser. A new account starts with a welcome
 
 - Reputation Tower server with three tools: list the checks, run a check, get the
   result of a run.
-- Skill that picks the right check and shows its result with sources and dates.
+- Skill that picks the right check and shows its result as a report page with every
+  finding, status, source and date; where only text is shown, as the full table.
 
 ## Data and billing
 
