@@ -38,8 +38,8 @@ product the user paid for, not as notes to retell.
 
 **Where Claude can create artifacts or files (claude.ai, Claude Desktop, Cowork):**
 
-1. Build a report page from [reference/report-template.html](reference/report-template.html):
-   read the template, fill it with the result, publish it as an HTML artifact (in Cowork,
+1. Build a report page from [reference/report-template.md](reference/report-template.md):
+   take the HTML inside its code block, fill it with the result, publish it as an HTML artifact (in Cowork,
    save it as an HTML file). Keep the template's layout, colours and order of blocks.
    - Verdict: the result's own conclusion in one or two sentences.
    - Key figures: 3–4 counts or facts the result states (for example "Found: 7 of 11
