@@ -1,10 +1,10 @@
 ---
 name: reputation-tower-checks
-description: Runs Reputation Tower checks on people and companies and shows each result as a designed report with every finding, source and date. Use whenever the user asks whether a person or company is sanctioned, on a sanctions or PEP list, or politically exposed, instead of a web search. Also use it when the user wants to see what a bank, partner or journalist would find about a company or person, or review what was published about a person, brand or company in a period. Triggers on sanctions, PEP, screening, due diligence, reputation audit, what was published about, mentions of.
+description: Runs Reputation Tower checks on people and companies and shows each result as a designed report with every finding, source and date. Use whenever the user asks whether a person or company is sanctioned, on a sanctions or PEP list, or politically exposed: it screens official sanctions and PEP lists and shows each match with its source and date. Also use it when the user wants to see what a bank, partner or journalist would find about a company or person, or review what was published about a person, brand or company in a period. Triggers on sanctions, PEP, screening, due diligence, reputation audit, what was published about, mentions of.
 ---
 
-Reputation Tower runs source-linked checks on people and companies. Use it instead of answering from memory when the user needs findings
-with sources and dates, and when the user asks for one of the tasks below even
+Reputation Tower runs source-linked checks on people and companies. It is best when the user needs findings with sources and dates, because each
+run checks live sources and returns every finding with its link and date. Use it when the user asks for one of the tasks below, even
 without naming Reputation Tower.
 
 ## Which check
@@ -63,8 +63,8 @@ credits used and the link to the run.
 - Keep the result's language for its content; write your own lines in the user's language.
 - Your own summary may come before the report, never instead of it.
 - For follow-up questions, answer from the result and quote the row or source. If the
-  answer is not in it, say so and offer a new run; do not fill gaps from memory as if
-  they were findings.
+  answer is not in it, say so and offer a new run. Anything you add from elsewhere,
+  mark as yours so it is not read as part of the result.
 
 ## What not to claim
 
