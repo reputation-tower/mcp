@@ -1,7 +1,7 @@
 {
   "name": "reputation-tower",
   "displayName": "Reputation Tower",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Sanctions and PEP checks, reputation risk audits and mention reviews of people and companies, each finding with its source and date.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
